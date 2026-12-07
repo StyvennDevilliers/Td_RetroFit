@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Td_RetroFit</string>
+    <string name="students_loading">Chargement des étudiants…</string>
+    <string name="students_empty">Aucun étudiant disponible.</string>
+    <string name="students_load_error">Impossible de charger les étudiants.</string>
+    <string name="students_connection_error">Erreur de connexion. Réessayez plus tard.</string>
+    <string name="student_name_fallback">Étudiant sans nom</string>
+    <string name="student_id">Identifiant : %1$s</string>
+    <string name="student_age">Âge : %1$s</string>
+    <string name="student_age_unknown">Non renseigné</string>
+    <string name="student_photo_description">Photo de l’étudiant</string>
+</resources>
